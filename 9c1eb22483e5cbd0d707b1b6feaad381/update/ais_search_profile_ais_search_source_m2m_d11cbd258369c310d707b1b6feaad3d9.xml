@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="ais_search_profile_ais_search_source_m2m">
+    <ais_search_profile_ais_search_source_m2m action="INSERT_OR_UPDATE">
+        <exclude_attachments_in_now_assist_genius_results>false</exclude_attachments_in_now_assist_genius_results>
+        <exclude_in_now_assist_genius_results>false</exclude_in_now_assist_genius_results>
+        <exclude_in_regular_search>false</exclude_in_regular_search>
+        <profile display_value="laptop-request-process Search Profile">110cf5253269c310052ad7ed0e379685</profile>
+        <search_source display_value="Request Task">991cbd258369c310d707b1b6feaad3d2</search_source>
+        <sys_class_name>ais_search_profile_ais_search_source_m2m</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 03:39:29</sys_created_on>
+        <sys_id>d11cbd258369c310d707b1b6feaad3d9</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>laptop-request-process Search Profile.Request Task</sys_name>
+        <sys_package display_value="Laptop Request Process" source="x_1877517_laptop_0">9c1eb22483e5cbd0d707b1b6feaad381</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Laptop Request Process">9c1eb22483e5cbd0d707b1b6feaad381</sys_scope>
+        <sys_update_name>ais_search_profile_ais_search_source_m2m_d11cbd258369c310d707b1b6feaad3d9</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 03:39:29</sys_updated_on>
+    </ais_search_profile_ais_search_source_m2m>
+</record_update>

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="question_choice">
+    <question_choice action="INSERT_OR_UPDATE">
+        <inactive>false</inactive>
+        <misc>0</misc>
+        <order>200</order>
+        <published_ref/>
+        <question display_value="Laptop type">8f40c36883e5cbd0d707b1b6feaad392</question>
+        <rec_misc>0</rec_misc>
+        <sys_class_name>question_choice</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-15 06:10:12</sys_created_on>
+        <sys_id>4bb1032c83e5cbd0d707b1b6feaad31b</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>Developer Laptop</sys_name>
+        <sys_package display_value="Laptop Request Process" source="x_1877517_laptop_0">9c1eb22483e5cbd0d707b1b6feaad381</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Laptop Request Process">9c1eb22483e5cbd0d707b1b6feaad381</sys_scope>
+        <sys_update_name>question_choice_4bb1032c83e5cbd0d707b1b6feaad31b</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-15 06:12:26</sys_updated_on>
+        <text>Developer Laptop</text>
+        <value>Developer</value>
+    </question_choice>
+    <fx_price action="delete_multiple" query="id=4bb1032c83e5cbd0d707b1b6feaad31b"/>
+    <fx_price action="INSERT_OR_UPDATE">
+        <amount>0</amount>
+        <currency display_value="USD">USD</currency>
+        <field>misc</field>
+        <id>4bb1032c83e5cbd0d707b1b6feaad31b</id>
+        <parent/>
+        <reference_amount>0</reference_amount>
+        <reference_currency display_value="USD">USD</reference_currency>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-15 06:10:12</sys_created_on>
+        <sys_id>33c1c32c83e5cbd0d707b1b6feaad3c7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-15 06:10:12</sys_updated_on>
+        <table>question_choice</table>
+        <type>calculated</type>
+    </fx_price>
+    <fx_price action="INSERT_OR_UPDATE">
+        <amount>0</amount>
+        <currency display_value="USD">USD</currency>
+        <field>rec_misc</field>
+        <id>4bb1032c83e5cbd0d707b1b6feaad31b</id>
+        <parent/>
+        <reference_amount>0</reference_amount>
+        <reference_currency display_value="USD">USD</reference_currency>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-15 06:10:12</sys_created_on>
+        <sys_id>f7c1c32c83e5cbd0d707b1b6feaad3c6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-15 06:10:12</sys_updated_on>
+        <table>question_choice</table>
+        <type>calculated</type>
+    </fx_price>
+</record_update>

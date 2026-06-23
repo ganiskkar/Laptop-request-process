@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget">
+    <par_dashboard_widget action="DELETE">
+        <canvas display_value="">e82c35658369c310d707b1b6feaad35e</canvas>
+        <component display_value="List">7ff373544303121093711347efb8f23c</component>
+        <component_props>{"dataSources":[{"allowRealTime":true,"dataCategories":["trend","group","simple"],"filterQuery":"active=true^assigned_toDYNAMIC90d1921e5f510100a9ad2572f2b477fe","id":"8e2cb5658369c310d707b1b6feaad328","isDatabaseView":false,"sourceType":"table","tableOrViewName":"sn_creatorstudio_task","metadataLabel":"Request Task"}],"allowAdditionalGroupByPerMetric":false,"emptyStateAlignment":"vertical-centered","emptyStateContent":"There are no scores available for the selected criteria. Contact your admin for more info.","emptyStateHeading":"No data available.","emptyStateHeadingLevel":3,"emptyStateIllustration":"no-data","enableCustomEmptyState":false,"enableDrilldown":true,"enableRealTimeUpdate":false,"filterConfigurations":"@state.parFilters","headingLevel":2,"metrics":[{"aggregateFunction":"COUNT","axisId":"primary","dataSource":"dGFibGVpbmNpZGVudDE3MzYzNjA0MzU5NjM=","id":"ZEdGaWJHVnBibU5wWkdWdWRERTNNell6TmpBME16VTVOak09MTczNjM2MDQzNjgwMQ==","numberFormat":{"customFormat":false}}],"showAdditionalGroupBySelector":false,"showFilterIcon":true,"showHeaderSeparator":false,"showHeader":true,"showLoadingIndicator":false,"wrapTitle":false,"allowListPagination":true,"columnLimit":0,"limit":10,"maxCharLimit":4000,"bareBorder":false,"wrapCellContent":"useLineBreaksUserPref","showPersonalization":false,"hideDotwalk":false,"showColumnReorder":false,"showColumnGrouping":false,"showColumnResizing":false,"showColumnFiltering":false,"showColumnSorting":true,"followFilters":true,"showLinks":true,"showViewAll":true,"showInlineEditing":false,"table":"sn_creatorstudio_task","headerTitle":"My Work","showExportOption":true,"sortByOrder":"ORDERBY","lineClamp":1,"showBorder":true,"headerTitleAlignment":"start","componentId":"e76jhlqo","groupByField":""}</component_props>
+        <h>18</h>
+        <name/>
+        <required_translations>[{"comment":"","message":"No data available.","code":"PAR_DASHBOARD.e82c35658369c310d707b1b6feaad35e.bd2c75658369c310d707b1b6feaad39a"},{"comment":"","message":"There are no scores available for the selected criteria. Contact your admin for more info.","code":"PAR_DASHBOARD.e82c35658369c310d707b1b6feaad35e.bd2c75658369c310d707b1b6feaad39a"},{"comment":"","message":"My Work","code":"PAR_DASHBOARD.e82c35658369c310d707b1b6feaad35e.bd2c75658369c310d707b1b6feaad39a"}]</required_translations>
+        <stored_component/>
+        <sys_class_name>par_dashboard_widget</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 03:39:48</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>bd2c75658369c310d707b1b6feaad39a</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package display_value="Laptop Request Process" source="x_1877517_laptop_0">9c1eb22483e5cbd0d707b1b6feaad381</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Laptop Request Process">9c1eb22483e5cbd0d707b1b6feaad381</sys_scope>
+        <sys_update_name>par_dashboard_widget_bd2c75658369c310d707b1b6feaad39a</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 03:56:11</sys_updated_on>
+        <visualization/>
+        <w>48</w>
+        <widget_props/>
+        <x>0</x>
+        <y>28</y>
+    </par_dashboard_widget>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Laptop Request Process">9c1eb22483e5cbd0d707b1b6feaad381</application>
+        <file_path/>
+        <instance_id>c9c790cdebb42e94e9bbfddacad0cdc2</instance_id>
+        <instance_name>dev319912</instance_name>
+        <name>par_dashboard_widget_bd2c75658369c310d707b1b6feaad39a</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget"><par_dashboard_widget action="INSERT_OR_UPDATE"><canvas display_value="">e82c35658369c310d707b1b6feaad35e</canvas><component display_value="List">7ff373544303121093711347efb8f23c</component><component_props>{"dataSources":[{"allowRealTime":true,"dataCategories":["trend","group","simple"],"filterQuery":"active=true^assigned_toDYNAMIC90d1921e5f510100a9ad2572f2b477fe","id":"8e2cb5658369c310d707b1b6feaad328","isDatabaseView":false,"sourceType":"table","tableOrViewName":"sn_creatorstudio_task","metadataLabel":"Request Task"}],"allowAdditionalGroupByPerMetric":false,"emptyStateAlignment":"vertical-centered","emptyStateContent":"There are no scores available for the selected criteria. Contact your admin for more info.","emptyStateHeading":"No data available.","emptyStateHeadingLevel":3,"emptyStateIllustration":"no-data","enableCustomEmptyState":false,"enableDrilldown":true,"enableRealTimeUpdate":false,"filterConfigurations":"@state.parFilters","headingLevel":2,"metrics":[{"aggregateFunction":"COUNT","axisId":"primary","dataSource":"dGFibGVpbmNpZGVudDE3MzYzNjA0MzU5NjM=","id":"ZEdGaWJHVnBibU5wWkdWdWRERTNNell6TmpBME16VTVOak09MTczNjM2MDQzNjgwMQ==","numberFormat":{"customFormat":false}}],"showAdditionalGroupBySelector":false,"showFilterIcon":true,"showHeaderSeparator":false,"showHeader":true,"showLoadingIndicator":false,"wrapTitle":false,"allowListPagination":true,"columnLimit":0,"limit":10,"maxCharLimit":4000,"bareBorder":false,"wrapCellContent":"useLineBreaksUserPref","showPersonalization":false,"hideDotwalk":false,"showColumnReorder":false,"showColumnGrouping":false,"showColumnResizing":false,"showColumnFiltering":false,"showColumnSorting":true,"followFilters":true,"showLinks":true,"showViewAll":true,"showInlineEditing":false,"table":"sn_creatorstudio_task","headerTitle":"My Work","showExportOption":true,"sortByOrder":"ORDERBY","lineClamp":1,"showBorder":true,"headerTitleAlignment":"start","componentId":"e76jhlqo","groupByField":""}</component_props><h>18</h><name/><required_translations>[{"comment":"","message":"No data available.","code":"PAR_DASHBOARD.e82c35658369c310d707b1b6feaad35e.bd2c75658369c310d707b1b6feaad39a"},{"comment":"","message":"There are no scores available for the selected criteria. Contact your admin for more info.","code":"PAR_DASHBOARD.e82c35658369c310d707b1b6feaad35e.bd2c75658369c310d707b1b6feaad39a"},{"comment":"","message":"My Work","code":"PAR_DASHBOARD.e82c35658369c310d707b1b6feaad35e.bd2c75658369c310d707b1b6feaad39a"}]</required_translations><stored_component/><sys_class_name>par_dashboard_widget</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-06-18 03:39:48</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>bd2c75658369c310d707b1b6feaad39a</sys_id><sys_mod_count>4</sys_mod_count><sys_name/><sys_overrides/><sys_package display_value="Laptop Request Process" source="x_1877517_laptop_0">9c1eb22483e5cbd0d707b1b6feaad381</sys_package><sys_policy/><sys_scope display_value="Laptop Request Process">9c1eb22483e5cbd0d707b1b6feaad381</sys_scope><sys_update_name>par_dashboard_widget_bd2c75658369c310d707b1b6feaad39a</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-06-18 03:56:11</sys_updated_on><visualization/><w>48</w><widget_props/><x>0</x><y>28</y></par_dashboard_widget></record_update>]]></payload>
+        <payload_hash>426846495</payload_hash>
+        <record_name/>
+        <reverted_from/>
+        <source>5c1eb22483e5cbd0d707b1b6feaad3e1</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 03:56:11</sys_created_on>
+        <sys_id>fdeff5ad8369c310d707b1b6feaad3b2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19ed8df45ee0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 03:56:11</sys_updated_on>
+        <type>PAR Dashboard Widget</type>
+        <update_guid>bdeff5add869c3108c3b5c4ec577a6b1</update_guid>
+        <update_guid_history>bdeff5add869c3108c3b5c4ec577a6b1:426846495,9b9f3d6db069c310e11c3a98aa92fd0c:-249200063,6dfd3969d369c310e1a45d5bd129e2d4:1199244152,8e2cb5652369c310401ee1ae9485ca2c:676725393,752c7565d769c310777792acaae4289d:-632631542</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="">3b82c66583a9c310d707b1b6feaad36f</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 04:07:47</sys_created_on>
+        <sys_db_object display_value="" name="par_dashboard_widget">par_dashboard_widget</sys_db_object>
+        <sys_id>74f2c63a06904432a5e23fcb020006e4</sys_id>
+        <sys_metadata>bd2c75658369c310d707b1b6feaad39a</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Laptop Request Process" source="x_1877517_laptop_0">9c1eb22483e5cbd0d707b1b6feaad381</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Laptop Request Process">9c1eb22483e5cbd0d707b1b6feaad381</sys_scope>
+        <sys_scope_delete display_value="">88233cf439b9484eb1858b1b34eeeb44</sys_scope_delete>
+        <sys_update_name>par_dashboard_widget_bd2c75658369c310d707b1b6feaad39a</sys_update_name>
+        <sys_update_version display_value="par_dashboard_widget_bd2c75658369c310d707b1b6feaad39a">fdeff5ad8369c310d707b1b6feaad3b2</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 04:07:47</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_applicability_m2m_list">
+    <sys_ux_applicability_m2m_list action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <applicability display_value="Audience for app laptop-request-process">530c79258369c310d707b1b6feaad3d8</applicability>
+        <list display_value="Open">ab0cb9258369c310d707b1b6feaad377</list>
+        <order>100</order>
+        <sys_class_name>sys_ux_applicability_m2m_list</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 03:39:22</sys_created_on>
+        <sys_id>af0cb9258369c310d707b1b6feaad37b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Laptop Request Process" source="x_1877517_laptop_0">9c1eb22483e5cbd0d707b1b6feaad381</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Laptop Request Process">9c1eb22483e5cbd0d707b1b6feaad381</sys_scope>
+        <sys_update_name>sys_ux_applicability_m2m_list_af0cb9258369c310d707b1b6feaad37b</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 03:39:22</sys_updated_on>
+    </sys_ux_applicability_m2m_list>
+</record_update>

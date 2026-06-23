@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_permission">
+    <par_dashboard_permission action="INSERT_OR_UPDATE">
+        <can_read>true</can_read>
+        <can_share>false</can_share>
+        <can_write>false</can_write>
+        <dashboard display_value="Laptop Request Process">9c2cf1658369c310d707b1b6feaad3bb</dashboard>
+        <group/>
+        <owner>false</owner>
+        <role display_value="x_1877517_laptop_0.user" name="x_1877517_laptop_0.user">d41ef22483e5cbd0d707b1b6feaad354</role>
+        <sys_class_name>par_dashboard_permission</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 03:39:50</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>522cb5658369c310d707b1b6feaad345</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>9c2cf1658369c310d707b1b6feaad3bb</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Laptop Request Process" source="x_1877517_laptop_0">9c1eb22483e5cbd0d707b1b6feaad381</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Laptop Request Process">9c1eb22483e5cbd0d707b1b6feaad381</sys_scope>
+        <sys_update_name>par_dashboard_permission_522cb5658369c310d707b1b6feaad345</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 03:39:50</sys_updated_on>
+        <user/>
+    </par_dashboard_permission>
+</record_update>

@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_related sys_domain="global" table="sn_creatorstudio_task" version="2" view="workspace-laptop-request-process-0">
+        <sys_ui_related_list_entry action="INSERT_OR_UPDATE">
+            <filter/>
+            <group_by_field/>
+            <list_id display_value="Request Task - Workspace Laptop Request Process 0" name="sn_creatorstudio_task" related_list="NULL" sys_domain="global" view="510cf5252c69c310552771ccd790087a">2f1c71658369c310d707b1b6feaad3b9</list_id>
+            <order_by/>
+            <position>0</position>
+            <related_list>task.parent</related_list>
+            <sys_class_name>sys_ui_related_list_entry</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-18 03:39:38</sys_created_on>
+            <sys_id>eb1c71658369c310d707b1b6feaad3bc</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-18 03:39:38</sys_updated_on>
+        </sys_ui_related_list_entry>
+        <sys_ui_related_list_entry action="INSERT_OR_UPDATE">
+            <filter/>
+            <group_by_field/>
+            <list_id display_value="Request Task - Workspace Laptop Request Process 0" name="sn_creatorstudio_task" related_list="NULL" sys_domain="global" view="510cf5252c69c310552771ccd790087a">2f1c71658369c310d707b1b6feaad3b9</list_id>
+            <order_by/>
+            <position>1</position>
+            <related_list>sysapproval_approver.sysapproval</related_list>
+            <sys_class_name>sys_ui_related_list_entry</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-18 03:39:39</sys_created_on>
+            <sys_id>6f1c71658369c310d707b1b6feaad3bd</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-18 03:39:39</sys_updated_on>
+        </sys_ui_related_list_entry>
+        <sys_ui_related_list_entry action="INSERT_OR_UPDATE">
+            <filter/>
+            <group_by_field/>
+            <list_id display_value="Request Task - Workspace Laptop Request Process 0" name="sn_creatorstudio_task" related_list="NULL" sys_domain="global" view="510cf5252c69c310552771ccd790087a">2f1c71658369c310d707b1b6feaad3b9</list_id>
+            <order_by/>
+            <position>2</position>
+            <related_list>sysapproval_group.parent</related_list>
+            <sys_class_name>sys_ui_related_list_entry</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-18 03:39:39</sys_created_on>
+            <sys_id>e31c71658369c310d707b1b6feaad3be</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-18 03:39:39</sys_updated_on>
+        </sys_ui_related_list_entry>
+        <sys_ui_related_list action="INSERT_OR_UPDATE">
+            <calculated_name>Request Task - Workspace Laptop Request Process 0</calculated_name>
+            <filter/>
+            <name>sn_creatorstudio_task</name>
+            <order_by/>
+            <position/>
+            <related_list/>
+            <sys_class_name>sys_ui_related_list</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-18 03:39:38</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>2f1c71658369c310d707b1b6feaad3b9</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>Request Task - Workspace Laptop Request Process 0</sys_name>
+            <sys_package display_value="Laptop Request Process" source="x_1877517_laptop_0">9c1eb22483e5cbd0d707b1b6feaad381</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Laptop Request Process">9c1eb22483e5cbd0d707b1b6feaad381</sys_scope>
+            <sys_update_name>sys_ui_related_sn_creatorstudio_task_workspace-laptop-request-process-0</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-18 03:39:38</sys_updated_on>
+            <sys_user/>
+            <view display_value="Workspace Laptop Request Process 0" name="workspace-laptop-request-process-0">510cf5252c69c310552771ccd790087a</view>
+            <view_name/>
+        </sys_ui_related_list>
+    </sys_ui_related>
+</record_update>
